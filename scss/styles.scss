@@ -1,0 +1,22 @@
+@import "normalize";
+@import "variables";
+@import "small";
+
+// 35em is also 560px (if basefont is 16px)
+@media only screen and (min-width: 35rem) {
+  @import "medium";
+}
+
+// 64em is also 1028px (if basefont is 16px)
+@media only screen and (min-width: 64rem) {
+  @import "large";
+
+  // Fix for header, nav, main
+  header, nav, main {
+    max-width: 1200px;  // or any width you prefer
+    width: 100%;        // ensures responsiveness
+    margin-left: auto;  // centers the container
+    margin-right: auto;
+  }
+}
+
